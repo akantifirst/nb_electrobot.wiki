@@ -1,8 +1,10 @@
 Cable section is calculated basing on the follwing criteria:
 1. Cable overheating
-
+The DIN VDE tables are stored in sqlite3 database.
 2. Voltage drop
+Math equation is used to check if voltage drop is lower than 3%
 3. Short circuit
+Math equation is used
 4. Maximal length
 
 h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
